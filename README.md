@@ -20,6 +20,14 @@
   <img src="https://streak-stats.demolab.com?user=DHIRAJ-J-S&theme=github-dark-blue&hide_border=true&background=0d1117&ring=4488ff&fire=4488ff&currStreakLabel=4488ff" alt="GitHub streak" />
 </p>
 
+## Flight Log · my portfolio, as a game
+
+<p align="center">
+  <a href="https://dhiraj-j-s.github.io"><img src="https://img.shields.io/badge/Play%20it-dhiraj--j--s.github.io-ff4a1c?style=for-the-badge&labelColor=161b22" alt="Play Flight Log at dhiraj-j-s.github.io" /></a>
+</p>
+
+Fly a drone around a small island: each of the seven landing pads opens part of my work in UAVs, electronics and radio. Built with three.js on WebGPU, Rapier physics and Web Audio, with no image, model or sound files; everything is generated in code. There's a timed gate run, a maze-solving line-follower robot, a payload drop, drone soccer and a few secrets. Prefer to just read? Hit **Classic view**. Source: [DHIRAJ-J-S.github.io](https://github.com/DHIRAJ-J-S/DHIRAJ-J-S.github.io)
+
 ## Top Repositories
 
 | <a href="https://github.com/DHIRAJ-J-S/MinimalSF_Launcher"><img align="center" src="https://github-readme-stats-rho-lilac-21.vercel.app/api/pin/?username=DHIRAJ-J-S&repo=MinimalSF_Launcher&theme=github_dark&hide_border=true&title_color=4488ff&icon_color=4488ff" alt="MinimalSF_Launcher" /></a> | <a href="https://github.com/DHIRAJ-J-S/MinimalSF_Extended"><img align="center" src="https://github-readme-stats-rho-lilac-21.vercel.app/api/pin/?username=DHIRAJ-J-S&repo=MinimalSF_Extended&theme=github_dark&hide_border=true&title_color=4488ff&icon_color=4488ff" alt="MinimalSF_Extended" /></a> |
@@ -30,6 +38,7 @@
 
 ## Contact
 For questions, feedback or collaboration, reach out via:
+- **Portfolio (playable)**: [dhiraj-j-s.github.io](https://dhiraj-j-s.github.io) <br>
 - **MinimalSF website**: [dhiraj-j-s.github.io/MinimalSF_Launcher](https://dhiraj-j-s.github.io/MinimalSF_Launcher/) <br>
 - **Get MinimalSF**: [F-Droid](https://f-droid.org/packages/io.github.dhiraj_j_s.minimalsf/) · [GitHub Releases](https://github.com/DHIRAJ-J-S/MinimalSF_Launcher/releases/latest) <br>
 - **Bugs and ideas**: [Open an issue](https://github.com/DHIRAJ-J-S/MinimalSF_Launcher/issues) <br>
